@@ -1,3 +1,3 @@
 Welcome to the rbb wiki!
 
-* Test Plan
+* [Test Plan][test-plan]
