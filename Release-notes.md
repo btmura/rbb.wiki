@@ -1,3 +1,6 @@
+2.1
+- Fixed pending comments of another account would not appear
+
 2.0
 - Multiple account support
 - Create posts, comment, message, and vote.
