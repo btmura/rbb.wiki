@@ -1,5 +1,7 @@
 Welcome to the rbb wiki!
 
+* [[Release notes]]
+
 2.0
 - Multiple account support
 - Create posts, comment, message, and vote.
