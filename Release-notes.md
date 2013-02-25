@@ -2,10 +2,12 @@
 - Add unread mail icon in account spinner dropdown.
 - Add share option to individual comments and posts.
 - Fixed duplicate downs shown on large screens.
+- Fixed crash when voting on messages.
 - Fixed an issue with incorrect thumbnails being shown.
 - Fixed an issue with misplaced pending comments.
 - Enable activity transitions on small screens.
-- Change unread mail icon.
+- Changed unread mail icon to mail with a star.
+- Changed details shown for messages on large screens.
 
 2.1 - 2/18/2013
 - Fixed pending comments of another account would not appear
