@@ -3,6 +3,7 @@
 - Add share option to individual comments and posts.
 - Fixed duplicate downs shown on large screens.
 - Fixed an issue with incorrect thumbnails being shown.
+- Fixed an issue with misplaced pending comments.
 - Enable activity transitions on small screens.
 - Change unread mail icon.
 
