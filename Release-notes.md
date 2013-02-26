@@ -5,6 +5,7 @@
 - Fixed crash when voting on messages.
 - Fixed an issue with incorrect thumbnails being shown.
 - Fixed an issue with misplaced pending comments.
+- Fixed an issue with /u/null appearing and saving not working.
 - Enable activity transitions on small screens.
 - Changed unread mail icon to mail with a star.
 - Changed details shown for messages on large screens.
