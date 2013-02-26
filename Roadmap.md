@@ -7,6 +7,7 @@ Small
 
 Medium
 - Jump to comments option
+- Lines on the sides of thread
 - Theme switcher
 
 Large
