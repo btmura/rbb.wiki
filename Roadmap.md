@@ -2,7 +2,7 @@ Small
 - Some performance analysis
   - 2/21 - No red overdraw areas seen, so that is great news.
   - Take a look at some systraces and other charts to figure out why thumbnails are still janky.
-- Add a small new mail icon next to account names in the account spinner dropdown
+- Share button on subreddits
 - Expand saving and hiding for multiple selections
 
 Medium
