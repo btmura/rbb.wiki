@@ -9,6 +9,7 @@ Medium
 - Jump to comments option
 - Lines on the sides of thread
 - Theme switcher
+- Tutorial for new users
 
 Large
 - Support full markdown support with tables.
