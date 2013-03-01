@@ -1,4 +1,6 @@
-2.2 - NOT RELEASED YET
+2.3 - NOT YET RELEASED
+
+2.2 - 3/1/2013
 - Added unread mail icon in account spinner dropdown.
 - Added share option to individual comments and posts.
 - Fixed duplicate downs shown on large screens.
