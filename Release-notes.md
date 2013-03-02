@@ -1,4 +1,6 @@
 2.3 - NOT YET RELEASED
+- Added ability to switch themes
+- Fixed thumbnail scaling issue
 
 2.2 - 3/1/2013
 - Added unread mail icon in account spinner dropdown.
