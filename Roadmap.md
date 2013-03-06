@@ -6,9 +6,6 @@ Small
 - Expand saving and hiding for multiple selections
 
 Medium
-- Jump to comments option
-- Lines on the sides of thread
-- Theme switcher
 - Tutorial for new users
 
 Large
