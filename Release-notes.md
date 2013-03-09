@@ -1,4 +1,4 @@
-2.3 - NOT YET RELEASED
+2.3 - 3/8/2013
 - Added ability to switch themes.
 - Added lines next to comments.
 - Added long press option to go directly to comments.
