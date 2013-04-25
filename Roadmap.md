@@ -4,9 +4,10 @@ Small
   - Take a look at some systraces and other charts to figure out why thumbnails are still janky.
 - Share button on subreddits
 - Expand saving and hiding for multiple selections
+- Refresh button
 
 Medium
-- Tutorial for new users
+- Comment filters
 
 Large
 - Support full markdown support with tables.
