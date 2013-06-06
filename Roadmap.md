@@ -5,9 +5,11 @@ Small
 - Share button on subreddits
 - Expand saving and hiding for multiple selections
 - Refresh button
+- Allow saving images and videos
 
 Medium
 - Comment filters
+- Change link colors after opening things
 
 Large
 - Support full markdown support with tables.
