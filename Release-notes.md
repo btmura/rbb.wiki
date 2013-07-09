@@ -3,6 +3,8 @@
 - Added YouTube player integration
 - Added formatting for code blocks
 - Added header image to sidebars
+- Changed composer and sidebars to be full screen
+- Remove long press option to go directly to comments
 - Major internal overhaul to fix a variety of stability and speed issues
 
 2.3 - 3/8/2013
