@@ -1,8 +1,9 @@
-2.4 - UNRELEASED
+2.4 - WORK IN PROGRESS - NOT RELEASED
 - Added split action bar for smaller screens
 - Added YouTube player integration
 - Added formatting for code blocks
 - Added header image to sidebars
+- Changed spinner to show both link and comment karma
 - Changed composer and sidebars to be full screen
 - Remove long press option to go directly to comments
 - Major internal overhaul to fix a variety of stability and speed issues
