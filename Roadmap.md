@@ -14,6 +14,4 @@ Medium
 Large
 - Support full markdown support with tables.
 - Revamped post and message composer with the ability to save any number of drafts.
-- Replace the swiping pager with something like the G+ content/comments hybrid view.
 - Replace account sign in dialog with new/existing account wizard.
-- Add ability to hide posts
