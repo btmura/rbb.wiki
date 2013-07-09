@@ -1,3 +1,10 @@
+2.4 - UNRELEASED
+- Added split action bar for smaller screens
+- Added YouTube player integration
+- Added formatting for code blocks
+- Added header image to sidebars
+- Major internal overhaul to fix a variety of stability and speed issues
+
 2.3 - 3/8/2013
 - Added ability to switch themes.
 - Added lines next to comments.
