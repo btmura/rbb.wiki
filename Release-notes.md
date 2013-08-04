@@ -1,4 +1,5 @@
-2.4 - WORK IN PROGRESS - NOT RELEASED
+3.0 - WORK IN PROGRESS - NOT RELEASED
+- Added navigation drawer and new layout for 7" tablets
 - Added split action bar for smaller screens
 - Added YouTube player integration
 - Added formatting for code blocks
