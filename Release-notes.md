@@ -4,8 +4,7 @@
 - Added split action bar for smaller screens
 - Swipe to hide things if you have an account
 - Added YouTube player integration
-- Added header image to sidebars
-- Added related subreddits tab to sidebars
+- Added header image, related subreddits, and share option for sidebars
 - Changed spinner to show both link and comment karma
 - Changed composer and sidebars to be full screen
 - Fixed code block and character reference formatting
