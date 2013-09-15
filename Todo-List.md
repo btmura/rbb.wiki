@@ -12,7 +12,7 @@ Medium
 - Chromecast support
 - Better comment navigation
 - Markdown options in composer
-- Draw indicators no thumbnail to denote type or show labels on rows
+- Draw indicators on thumbnail to denote type or show labels on rows
 
 Large
 - Support full markdown support with tables.
