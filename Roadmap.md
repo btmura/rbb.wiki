@@ -11,6 +11,7 @@ Medium
 - Change link colors after opening things
 - Chromecast support
 - Better comment navigation
+- Markdown options in composer
 
 Large
 - Support full markdown support with tables.
