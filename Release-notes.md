@@ -1,13 +1,16 @@
 3.0 - WORK IN PROGRESS - NOT RELEASED
+- Major internal overhaul to fix a variety of stability and speed issues
 - Added navigation drawer and new layout for 7" tablets
 - Added split action bar for smaller screens
+- Swipe to hide things if you have an account
 - Added YouTube player integration
-- Added formatting for code blocks
 - Added header image to sidebars
+- Added related subreddits tab to sidebars
 - Changed spinner to show both link and comment karma
 - Changed composer and sidebars to be full screen
-- Remove long press option to go directly to comments
-- Major internal overhaul to fix a variety of stability and speed issues
+- Fixed code block and character reference formatting
+- Don't clear task when launching from home screen
+- Remove long press option to go directly to comments - need to revise solution
 
 2.3 - 3/8/2013
 - Added ability to switch themes.
