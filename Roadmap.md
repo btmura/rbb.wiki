@@ -2,13 +2,15 @@ Small
 - Some performance analysis
   - 2/21 - No red overdraw areas seen, so that is great news.
   - Take a look at some systraces and other charts to figure out why thumbnails are still janky.
-- Share button on subreddits
-- Expand saving and hiding for multiple selections
+- Expand saving, hiding, marking read for multiple selections
 - Allow saving images and videos
 
 Medium
 - Comment filters
+- Search filters
 - Change link colors after opening things
+- Chromecast support
+- Better comment navigation
 
 Large
 - Support full markdown support with tables.
