@@ -1,6 +1,6 @@
 3.0 - WORK IN PROGRESS - NOT RELEASED
 - Major internal overhaul to fix a variety of stability and speed issues
-- Added navigation drawer and new layout for 7" tablets
+- Added navigation drawer and new layout for phones and 7" tablets
 - Added split action bar for smaller screens
 - Swipe to hide things if you have an account
 - Added YouTube player integration
