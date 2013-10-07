@@ -1,4 +1,4 @@
-3.0 - WORK IN PROGRESS - NOT RELEASED
+3.0 - 10/6/2013
 - Major internal overhaul to fix a variety of stability and speed issues
 - Added navigation drawer and new layout for phones and 7" tablets
 - Added split action bar for smaller screens
