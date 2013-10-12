@@ -6,3 +6,6 @@ Dependencies
 Google Play
 * [App Details](https://play.google.com/store/apps/details?id=com.btmura.android.reddit)
 * [Developer Console](https://play.google.com/apps/publish)
+
+Resources
+* [Reddit Markdown Syntax](http://www.reddit.com/r/gavin19/comments/z966b/reddit_markdown_syntax/)
