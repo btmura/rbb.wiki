@@ -1,3 +1,7 @@
+3.1 - NOT RELEASED YET
+- Touch status line of comments to expand and collapse instead of touching anywhere.
+- Potentially fix an issue where imgur images would not appear.
+
 3.0 - 10/6/2013
 - Major internal overhaul to fix a variety of stability and speed issues
 - Added navigation drawer and new layout for phones and 7" tablets
