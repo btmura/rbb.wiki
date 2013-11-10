@@ -1,4 +1,4 @@
-3.1 - NOT RELEASED YET
+3.1 - 11/9/2013
 - Touch status line of comments to expand and collapse instead of touching anywhere.
 - Potentially fix an issue where imgur images would not appear.
 
