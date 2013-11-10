@@ -1,4 +1,7 @@
-3.1 - 11/9/2013
+3.2 - 11/9/2013
+- Fixed issue with manifest that Play Store began complaining about.
+
+3.1 - NEVER RELEASED
 - Touch status line of comments to expand and collapse instead of touching anywhere.
 - Potentially fix an issue where imgur images would not appear.
 
