@@ -1,7 +1,11 @@
-3.2 - 11/9/2013
-- Fixed issue with manifest that Play Store began complaining about.
+3.3 - NOT RELEASED YET
+- Sort search results or comments
+- Long press images and links within browser to open, save, and share.
+- YouTube links within browser will try to use YouTube app.
+- Internal clean up and stability fixes
 
-3.1 - NEVER RELEASED
+3.2 / 3.1 - 11/9/2013
+- Fixed issue with manifest that caused Play Store to reject 3.1
 - Touch status line of comments to expand and collapse instead of touching anywhere.
 - Potentially fix an issue where imgur images would not appear.
 
