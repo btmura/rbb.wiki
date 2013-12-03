@@ -12,6 +12,7 @@ Medium
 - Draw indicators on thumbnail to denote type or show labels on rows
 
 Large
+- Multireddits
 - Support full markdown support: hr, numbered list
 - Revamped post and message composer with the ability to save any number of drafts.
 - Replace account sign in dialog with new/existing account wizard.
