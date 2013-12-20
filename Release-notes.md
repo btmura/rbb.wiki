@@ -2,7 +2,7 @@
 - Sort search results or comments.
 - Long press images and links within browser to open, save, and share.
 - View Markdown tables by clicking on "View table" links.
-- Internal clean up and stability fixes
+- Internal clean up, support library update, and stability fixes
 
 3.2 / 3.1 - 11/9/2013
 - Fixed issue with manifest that caused Play Store to reject 3.1
