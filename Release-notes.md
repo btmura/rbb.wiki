@@ -1,4 +1,4 @@
-3.3 - NOT RELEASED YET
+3.3 - 1/1/2014
 - Sort search results or comments.
 - Long press images and links within browser to open, save, and share.
 - View Markdown tables by clicking on "View table" links.
