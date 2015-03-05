@@ -1,11 +1,18 @@
+3.4 - UNRELEASED
+- Rename app to meet Reddit Licensing terms.
+- Fix overflow menu item overlapping share menu item.
+- Refresh comments.
+
 3.3 - 1/1/2014
 - Sort search results or comments.
 - Long press images and links within browser to open, save, and share.
 - View Markdown tables by clicking on "View table" links.
 - Internal clean up, support library update (potential fix for blank images), and stability fixes
 
-3.2 / 3.1 - 11/9/2013
+3.2 - 11/9/2013
 - Fixed issue with manifest that caused Play Store to reject 3.1
+
+3.1 - 11/9/2013
 - Touch status line of comments to expand and collapse instead of touching anywhere.
 - Potentially fix an issue where imgur images would not appear.
 
