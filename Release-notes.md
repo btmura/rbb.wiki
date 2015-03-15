@@ -1,13 +1,18 @@
 3.4 - UNRELEASED
 - Rename app to meet Reddit Licensing terms.
 - Fix overflow menu item overlapping share menu item.
-- Refresh comments.
+- Add refresh comments menu item.
+- Fix r/random not working.
+- Fix messages not being marked as read.
+- Fix Yahoo (!?) appearing when adding accounts.
+- Handle Reddit technical difficulties a bit better.
+- Internal clean up, support library update, fixes to work with Android Studio.
 
 3.3 - 1/1/2014
 - Sort search results or comments.
 - Long press images and links within browser to open, save, and share.
 - View Markdown tables by clicking on "View table" links.
-- Internal clean up, support library update (potential fix for blank images), and stability fixes
+- Internal clean up, support library update (potential fix for blank images), and stability fixes.
 
 3.2 - 11/9/2013
 - Fixed issue with manifest that caused Play Store to reject 3.1
@@ -17,17 +22,17 @@
 - Potentially fix an issue where imgur images would not appear.
 
 3.0 - 10/6/2013
-- Major internal overhaul to fix a variety of stability and speed issues
-- Added navigation drawer and new layout for phones and 7" tablets
-- Added split action bar for smaller screens
-- Swipe to hide things if you have an account
-- Added YouTube player integration
-- Added header image, related subreddits, and share option for sidebars
-- Changed spinner to show both link and comment karma
-- Changed composer and sidebars to be full screen
-- Fixed code block and character reference formatting
-- Don't clear task when launching from home screen
-- Remove long press option to go directly to comments - need to revise solution
+- Major internal overhaul to fix a variety of stability and speed issues.
+- Added navigation drawer and new layout for phones and 7" tablets.
+- Added split action bar for smaller screens.
+- Swipe to hide things if you have an account.
+- Added YouTube player integration.
+- Added header image, related subreddits, and share option for sidebars.
+- Changed spinner to show both link and comment karma.
+- Changed composer and sidebars to be full screen.
+- Fixed code block and character reference formatting.
+- Don't clear task when launching from home screen.
+- Remove long press option to go directly to comments - need to revise solution.
 
 2.3 - 3/8/2013
 - Added ability to switch themes.
