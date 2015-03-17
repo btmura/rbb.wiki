@@ -5,7 +5,7 @@
 - Fix r/random not working.
 - Fix messages not being marked as read.
 - Fix Yahoo (!?) appearing when adding accounts.
-- Handle Reddit technical difficulties a bit better.
+- Use HTTPS instead of HTTP everywhere.
 - Internal clean up, support library update, fixes to work with Android Studio.
 
 3.3 - 1/1/2014
