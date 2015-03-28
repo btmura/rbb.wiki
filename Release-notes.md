@@ -1,11 +1,11 @@
 3.4 - UNRELEASED
 - Rename app to meet Reddit Licensing terms.
-- Fix overflow menu item overlapping share menu item.
 - Add refresh comments menu item.
+- Use HTTPS instead of HTTP everywhere.
+- Fix overflow menu item overlapping share menu item.
 - Fix r/random not working.
 - Fix messages not being marked as read.
 - Fix Yahoo (!?) appearing when adding accounts.
-- Use HTTPS instead of HTTP everywhere.
 - Internal clean up, support library update, fixes to work with Android Studio.
 
 3.3 - 1/1/2014
