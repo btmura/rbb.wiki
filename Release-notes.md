@@ -1,4 +1,4 @@
-3.4 - UNRELEASED
+3.4 - 3/29/2015
 - Rename app to meet Reddit Licensing terms.
 - Add refresh comments menu item.
 - Use HTTPS instead of HTTP everywhere.
