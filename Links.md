@@ -10,4 +10,5 @@ Google Play
 Resources
 * [Reddit Markdown Syntax](http://www.reddit.com/r/gavin19/comments/z966b/reddit_markdown_syntax/)
 
+Other
 * [FOSS APKs](https://sites.google.com/site/btmura/code/rbb) - Scroll to bottom of the page.
