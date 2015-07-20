@@ -1,3 +1,9 @@
+3.5 - UNRELEASED
+- Switch to OAuth API to meet Reddit Licensing terms.
+- Reduce frequency of duplicate things appearing.
+- Fix subreddit search not working.
+- Rework mail indicator behavior to match Reddit changes.
+
 3.4 - 3/29/2015
 - Rename app to meet Reddit Licensing terms.
 - Add refresh comments menu item.
