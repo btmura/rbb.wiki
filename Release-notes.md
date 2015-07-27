@@ -4,6 +4,7 @@
 - Fix subreddit search not working.
 - Rework mail indicator behavior to match Reddit changes.
 - Support syncing more than a 100 subreddits.
+- Update YouTube Android Player library to 1.2.1
 
 3.4 - 3/29/2015
 - Rename app to meet Reddit Licensing terms.
