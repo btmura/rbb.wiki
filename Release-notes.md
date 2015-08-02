@@ -1,4 +1,4 @@
-3.5 - UNRELEASED
+3.5 - UNRELEASED - [Testing](Testing 3.5)
 - Switch to OAuth API to meet Reddit Licensing terms.
 - Reduce frequency of duplicate things appearing.
 - Fix subreddit search not working.
@@ -6,7 +6,6 @@
 - Support syncing more than a 100 subreddits.
 - Add random and Q&A comment sorting.
 - Update YouTube Android Player library to 1.2.1
-- [Testing Notes](Testing Notes 3.5)
 
 3.4 - 3/29/2015 - [Blog](http://fallingforreddit.blogspot.com/2015/03/back-with-new-name-bug-fixes-and-more.html)
 - Rename app to meet Reddit Licensing terms.
