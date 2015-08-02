@@ -6,6 +6,7 @@
 - Support syncing more than a 100 subreddits.
 - Add random and Q&A comment sorting.
 - Update YouTube Android Player library to 1.2.1
+
 - [[Testing Notes 3.5]]
 
 3.4 - 3/29/2015
