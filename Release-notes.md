@@ -6,8 +6,7 @@
 - Support syncing more than a 100 subreddits.
 - Add random and Q&A comment sorting.
 - Update YouTube Android Player library to 1.2.1
-
-- [[Testing Notes 3.5]]
+- [Testing Notes](Testing Notes 3.5)
 
 3.4 - 3/29/2015
 - Rename app to meet Reddit Licensing terms.
@@ -18,6 +17,7 @@
 - Fix messages not being marked as read.
 - Fix Yahoo (!?) appearing when adding accounts.
 - Internal clean up, support library update, fixes to work with Android Studio.
+- [Blog](http://fallingforreddit.blogspot.com/2015/03/back-with-new-name-bug-fixes-and-more.html)
 
 3.3 - 1/1/2014
 - Sort search results or comments.
