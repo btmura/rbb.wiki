@@ -8,7 +8,7 @@
 - Update YouTube Android Player library to 1.2.1
 - [Testing Notes](Testing Notes 3.5)
 
-3.4 - 3/29/2015
+3.4 - 3/29/2015 - [Blog](http://fallingforreddit.blogspot.com/2015/03/back-with-new-name-bug-fixes-and-more.html)
 - Rename app to meet Reddit Licensing terms.
 - Add refresh comments menu item.
 - Use HTTPS instead of HTTP everywhere.
@@ -17,7 +17,6 @@
 - Fix messages not being marked as read.
 - Fix Yahoo (!?) appearing when adding accounts.
 - Internal clean up, support library update, fixes to work with Android Studio.
-- [Blog](http://fallingforreddit.blogspot.com/2015/03/back-with-new-name-bug-fixes-and-more.html)
 
 3.3 - 1/1/2014
 - Sort search results or comments.
