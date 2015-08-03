@@ -105,8 +105,10 @@ post - long press - copy url | X
 post - new comment | X
 post - edit comment | X
 post - new message | 
+post - delete post | 
 post - upvote | X
 post - downvote | X
+post - youtube video | X
 user info - overview | X
 user info - comments | X
 user info - submitted | X
@@ -124,4 +126,7 @@ unsave | X
 hide | X
 unhide | X
 new post | X
+messages - inbox | X
+messages - unread | X
+messages - sent | X
 
