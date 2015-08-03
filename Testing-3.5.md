@@ -105,7 +105,7 @@ post - long press - copy url | X
 post - new comment | X
 post - edit comment | X
 post - new message | 
-post - delete post | 
+post - delete post | X
 post - upvote | X
 post - downvote | X
 post - youtube video | X
