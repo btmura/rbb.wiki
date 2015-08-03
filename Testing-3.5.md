@@ -104,7 +104,7 @@ post - long press - user info | X
 post - long press - copy url | X
 post - new comment | X
 post - edit comment | X
-post - new message | 
+post - new message | X
 post - delete post | X
 post - upvote | X
 post - downvote | X
