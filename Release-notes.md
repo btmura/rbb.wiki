@@ -1,4 +1,4 @@
-3.5 - UNRELEASED - [Testing](Testing 3.5)
+3.5 - 8/15/2015 - [Testing](Testing 3.5)
 - Switch to OAuth API to meet Reddit Licensing terms.
 - Reduce frequency of duplicate things appearing.
 - Fix subreddit search not working.
