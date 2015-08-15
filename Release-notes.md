@@ -1,5 +1,5 @@
-3.5 - 8/15/2015 - [Testing](Testing 3.5)
-- Switch to OAuth API to meet Reddit Licensing terms.
+3.5 - 8/15/2015 - [Blog](http://fallingforreddit.blogspot.com/2015/08/relogin-for-v35.html) [Testing](Testing 3.5)
+- RELOGIN - Switch to OAuth API to meet Reddit Licensing terms.
 - Reduce frequency of duplicate things appearing.
 - Fix subreddit search not working.
 - Rework mail indicator behavior to match Reddit changes.
